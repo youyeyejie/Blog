@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>等空一起看</title>
+  <g stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round">
+    <path fill="#3366ff" d="m6 15 41-5 6 43-41 6z"/>
+    <path fill="#fffef0" d="m17 9 42 6-6 45-42-6z"/>
+    <path fill="#ffcc00" d="m21 17 32 5-4 26-32-5z"/>
+  </g>
+  <path fill="#1a1a1a" d="m30 23 13 11-16 6z"/>
+  <circle cx="38" cy="11" r="7" fill="#ff5252" stroke="#1a1a1a" stroke-width="3.5"/>
+</svg>
